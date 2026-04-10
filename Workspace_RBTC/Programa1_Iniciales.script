@@ -1,0 +1,53 @@
+def Programa1_Iniciales():
+  global _hidden_verificationVariable=0
+  step_count_eac03139_fe6c_496f_b267_3954a84758da = 0.0
+  thread Step_Counter_Thread_55dcd6df_2053_4509_8358_50b538fe962d():
+    while (True):
+      step_count_eac03139_fe6c_496f_b267_3954a84758da = step_count_eac03139_fe6c_496f_b267_3954a84758da + 1.0
+      sync()
+    end
+  end
+  run Step_Counter_Thread_55dcd6df_2053_4509_8358_50b538fe962d()
+  set_target_payload(0.000000, [0.000000, 0.000000, 0.000000], [0.000000, 0.000000, 0.000000, 0.000000, 0.000000, 0.000000])
+  set_standard_analog_input_domain(0, 1)
+  set_standard_analog_input_domain(1, 1)
+  set_tool_analog_input_domain(0, 1)
+  set_tool_analog_input_domain(1, 1)
+  set_analog_outputdomain(0, 0)
+  set_analog_outputdomain(1, 0)
+  set_input_actions_to_default()
+  set_tool_communication(False, 115200, 0, 1, 1.5, 3.5)
+  set_tool_output_mode(0)
+  set_tool_digital_output_mode(0, 1)
+  set_tool_digital_output_mode(1, 1)
+  set_tool_voltage(0)
+  set_gravity([0.0, 0.0, 9.82])
+  tool_wrench_limit_disable()
+  motion_version_set(2)
+  set_safety_mode_transition_hardness(1)
+  set_tcp(p[0.0,0.0,0.0,0.0,0.0,0.0])
+  global J_Approach_p=p[-.181096722516, -.429251212886, .797936265252, -.001221359687, 3.116276528317, .038891915886]
+  global J_Approach_q=[-1.6847726606069013, -1.9775136698538152, -0.07591749543749593, -2.6866185582514004, 1.5928553909655399, -0.11506530878889798]
+  global J_1_p=p[-.181096722506, -.429251212802, .772536265198, -.001221359687, 3.116276528317, .038891915886]
+  global J_1_q=[-1.6847726606184805, -1.7971211051159024, -0.48077446904154986, -2.462154149385519, 1.592855390965222, -0.11506530880047361]
+  global J_2_p=p[-.181096722498, -.429251212735, .587135618311, -.001221359687, 3.116276528317, .038891915886]
+  global J_2_q=[-1.6847726607030147, -1.5041278504465891, -1.3720577871465967, -1.8638640859516533, 1.5928553909628862, -0.11506530888499356]
+  global J_3_p=p[-.181096722438, -.561067918277, .479434971196, -.001221359687, 3.116276528317, .038891915886]
+  global J_3_q=[-1.6588887678232096, -1.7737596163190688, -1.3604489836272302, -1.6052610686845217, 1.5935638027393237, -0.08918461074333184]
+  global J_Exit_p=p[-.181023222203, -.481583449329, .771073718107, -.001221359688, 3.116276528317, .038891915887]
+  global J_Exit_q=[-1.6727477597830953, -2.137361469228047, 0.11127890453309103, -2.713699964858705, 1.593186364356953, -0.10304199437381456]
+  $ 2 "Robot Program"
+  $ 3 "Popup: Se simulará la letra J"
+  popup("Se simulará la letra J", "Message", False, False, blocking=True)
+  $ 4 "MoveL"
+  $ 5 "J_Approach" "breakAfter"
+  movel(J_Approach_p, a=1.2, v=0.25)
+  $ 6 "J_1" "breakAfter"
+  movel(J_1_p, a=1.2, v=0.25)
+  $ 7 "J_2" "breakAfter"
+  movel(J_2_p, a=1.2, v=0.25)
+  $ 8 "J_3" "breakAfter"
+  movel(J_3_p, a=1.2, v=0.25)
+  $ 9 "J_Exit" "breakAfter"
+  movel(J_Exit_p, a=1.2, v=0.25)
+end

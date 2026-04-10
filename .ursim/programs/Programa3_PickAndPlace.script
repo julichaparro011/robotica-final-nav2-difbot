@@ -1,0 +1,150 @@
+def Programa3_PickAndPlace():
+  global _hidden_verificationVariable=0
+  set_standard_analog_input_domain(0, 1)
+  set_standard_analog_input_domain(1, 1)
+  set_tool_analog_input_domain(0, 1)
+  set_tool_analog_input_domain(1, 1)
+  set_analog_outputdomain(0, 0)
+  set_analog_outputdomain(1, 0)
+  set_input_actions_to_default()
+  set_gravity([0.0, 0.0, 9.82])
+  set_safety_mode_transition_hardness(1)
+  set_tool_communication(False, 115200, 0, 1, 1.5, 3.5)
+  set_tool_output_mode(0)
+  set_tool_digital_output_mode(0, 1)
+  set_tool_digital_output_mode(1, 1)
+  set_tool_voltage(0)
+  motion_version_set(2)
+  set_tcp(p[0.0,0.0,0.0,0.0,0.0,0.0])
+  tool_wrench_limit_disable()
+  set_target_payload(0.000000, [0.000000, 0.000000, 0.000000], [0.000000, 0.000000, 0.000000, 0.000000, 0.000000, 0.000000])
+  # begin: URCap Installation Node
+  #   Source: External Control, 1.0.5, FZI Research Center for Information Technology
+  #   Type: External Control
+  # end: URCap Installation Node
+  step_count_a8343f93_efc7_4a79_b227_ebf2335a33e2 = 0.0
+  thread Step_Counter_Thread_f2198674_4a86_4723_9f4d_2f29ca63507c():
+    while (True):
+      step_count_a8343f93_efc7_4a79_b227_ebf2335a33e2 = step_count_a8343f93_efc7_4a79_b227_ebf2335a33e2 + 1.0
+      sync()
+    end
+  end
+  run Step_Counter_Thread_f2198674_4a86_4723_9f4d_2f29ca63507c()
+  global Homee_p=p[-.134740000288, -.603587572307, .349750823912, -.001221359682, 3.116276528477, .038891915644]
+  global Homee_q=[-1.5772856336897894, -3.359506030349012, 1.5510528129297434, -2.929070802659581, 1.5956952272187652, -0.007586115056098741]
+  global Above_Pick1_p=p[-.134740000288, -.603587572230, .556151470749, -.001221359682, 3.116276528477, .038891915644]
+  global Above_Pick1_q=[-1.5772856336200434, -2.865026002786808, 1.0405388105063027, -2.9130368277966068, 1.5956952272205183, -0.007586114986352754]
+  global Pick1_p=p[-.134740000287, -.603587572173, .322350823895, -.001221359682, 3.116276528477, .038891915644]
+  global Pick1_q=[-1.577285633699045, -3.422041875905272, 1.596359583400114, -2.911841727573921, 1.5956952272185347, -0.0075861150653544485]
+  global Pick1_Exit_p=p[-.134740000285, -.603587571847, .535577617211, -.001221359682, 3.116276528477, .038891915644]
+  global Pick1_Exit_q=[-1.5772856336269925, -2.9184184083740643, 1.1086818091779147, -2.9277874208811343, 1.5956952272203457, -0.007586114993301862]
+  global Above_Place1_p=p[-.137032326361, -.568763650577, .699778279480, -.015962398974, 2.900104754518, -1.146895737792]
+  global Above_Place1_q=[-1.5832150338161064, -2.7786754460465364, 1.1254608797934047, -2.3062687444855867, 1.604350494628405, -0.010161552681323016]
+  global Place_1_p=p[-.121024189918, -.814625487344, -.007681759345, -.334730918250, 2.853905393969, -.995886467123]
+  global Place_1_q=[-1.5764358160715695, -3.897082199445496, 1.1155957419644693, -1.2749710028202328, 1.7410124983229074, -0.18110946006716588]
+  global Place_1_Exit_p=p[-.121021556513, -.813748603063, .615103696570, -.297646016417, 2.840800509645, -1.095890602755]
+  global Place_1_Exit_q=[-1.5737994587299262, -2.4971997078436905, -0.094536730402627, -1.3958835003543255, 1.7191590861136454, -0.15545521547176389]
+  global Above_Pick_2_p=p[-.121015714040, -.585156775638, .352875344817, -.197409058240, 2.969221933391, .044557449073]
+  global Above_Pick_2_q=[-1.5773903443097161, -3.3599586567175486, 1.5952582545342842, -2.9899260523593325, 1.7336174313912913, -0.14281554338342062]
+  global Pick2_p=p[-.121015714040, -.585156775638, .352875344817, -.197409058240, 2.969221933391, .044557449073]
+  global Pick2_q=[-1.5773903443097161, -3.3599586567175486, 1.5952582545342842, -2.9899260523593325, 1.7336174313912913, -0.14281554338342062]
+  global Pick2_Exit_p=p[-.121009871745, -.584270789277, .712884459763, -.197409058240, 2.969221933391, .044557449073]
+  global Pick2_Exit_q=[-1.5773903441841748, -2.161985349980691, -0.10900958614056933, -2.4836315184007183, 1.7336174313965897, -0.14281554325631252]
+  global Above_Place2_p=p[-.121003975213, -.586404410668, .281693471192, -.304492081647, 2.961379911815, -.853054576727]
+  global Above_Place2_q=[-1.5658552453080397, -1.9194656917242234, -1.9072835446662015, -0.33294417902842177, 1.6653149273043724, -0.17315657062448153]
+  global Place_2_p=p[-.121003975213, -.586404410607, -.038607175688, -.304492081647, 2.961379911815, -.853054576727]
+  global Place_2_q=[-1.5658552454311199, -2.612603081735495, -1.8892107199913566, 0.34212038629807523, 1.6653149273689891, -0.1731565707297058]
+  global Place_2_Exit_p=p[-.121003975214, -.586404410381, .563515413173, -.304492081647, 2.961379911815, -.853054576727]
+  global Place_2_Exit_q=[-1.5658552451997423, -1.7050076753080319, -1.406266845526054, -1.0484188945760167, 1.6653149272475192, -0.1731565705318907]
+  while (True):
+    $ 2 "Robot Program"
+    $ 3 "Loop"
+    while (True):
+      $ 4 "MoveJ"
+      $ 5 "Homee" "breakAfter"
+      movej(get_inverse_kin(Homee_p, qnear=Homee_q), a=1.3962634015954636, v=1.0471975511965976)
+      $ 6 "Ciclo_PickPlace_1"
+      $ 7 "MoveJ"
+      $ 8 "Above_Pick1" "breakAfter"
+      movej(get_inverse_kin(Above_Pick1_p, qnear=Above_Pick1_q), a=1.3962634015954636, v=1.0471975511965976)
+      $ 9 "MoveL"
+      $ 10 "Pick1" "breakAfter"
+      movel(Pick1_p, a=1.2, v=0.25)
+      $ 11 "Set DO[1]=On"
+      set_standard_digital_out(1, True)
+      $ 12 "SetPayloadNode: {mass=0.3 kg; centerOfGravity=(0.0, 0.0, 0.0); Ixx=0.000207, Iyy=0.000207, Izz=0.000207, Ixy=0.000000, Ixz=0.000000, Iyz=0.000000, transitionTime: 0.05 s}"
+      set_target_payload(0.300000, [0.000000, 0.000000, 0.000000], [0.000207, 0.000207, 0.000207, 0.000000, 0.000000, 0.000000], 0.050000)
+      $ 13 "Wait: 0.5"
+      sleep(0.5)
+      $ 14 "MoveL"
+      $ 15 "Pick1_Exit" "breakAfter"
+      movel(Pick1_Exit_p, a=1.2, v=0.25)
+      $ 16 "Wait: 0.5"
+      sleep(0.5)
+      $ 17 "MoveJ"
+      $ 18 "Above_Place1" "breakAfter"
+      movej(get_inverse_kin(Above_Place1_p, qnear=Above_Place1_q), a=1.3962634015954636, v=1.0471975511965976)
+      $ 19 "Wait: 0.5"
+      sleep(0.5)
+      $ 20 "MoveL"
+      $ 21 "Place_1" "breakAfter"
+      movel(Place_1_p, a=1.2, v=0.25)
+      $ 22 "Set DO[1]=Off"
+      set_standard_digital_out(1, False)
+      $ 23 "SetPayloadNode: {mass=0.0 kg; centerOfGravity=(0.0, 0.0, 0.0); Ixx=0.000000, Iyy=0.000000, Izz=0.000000, Ixy=0.000000, Ixz=0.000000, Iyz=0.000000, transitionTime: 0.05 s}"
+      set_target_payload(0.000000, [0.000000, 0.000000, 0.000000], [0.000000, 0.000000, 0.000000, 0.000000, 0.000000, 0.000000], 0.050000)
+      $ 24 "Wait: 0.5"
+      sleep(0.5)
+      $ 25 "MoveL"
+      $ 26 "Place_1_Exit" "breakAfter"
+      movel(Place_1_Exit_p, a=1.2, v=0.25)
+      $ 27 "Ciclo_PickPlace_2"
+      $ 28 "MoveJ"
+      $ 29 "Above_Pick_2" "breakAfter"
+      movej(get_inverse_kin(Above_Pick_2_p, qnear=Above_Pick_2_q), a=1.3962634015954636, v=1.0471975511965976)
+      $ 30 "MoveL"
+      $ 31 "Pick2" "breakAfter"
+      movel(Pick2_p, a=1.2, v=0.25)
+      $ 32 "Set DO[1]=On"
+      set_standard_digital_out(1, True)
+      $ 33 "SetPayloadNode: {mass=0.3 kg; centerOfGravity=(0.0, 0.0, 0.0); Ixx=0.000207, Iyy=0.000207, Izz=0.000207, Ixy=0.000000, Ixz=0.000000, Iyz=0.000000, transitionTime: 0.05 s}"
+      set_target_payload(0.300000, [0.000000, 0.000000, 0.000000], [0.000207, 0.000207, 0.000207, 0.000000, 0.000000, 0.000000], 0.050000)
+      $ 34 "Wait: 0.5"
+      sleep(0.5)
+      $ 35 "MoveL"
+      $ 36 "Pick2_Exit" "breakAfter"
+      movel(Pick2_Exit_p, a=1.2, v=0.25)
+      $ 37 "Wait: 0.5"
+      sleep(0.5)
+      $ 38 "MoveJ"
+      $ 39 "Above_Place2" "breakAfter"
+      movej(get_inverse_kin(Above_Place2_p, qnear=Above_Place2_q), a=1.3962634015954636, v=1.0471975511965976)
+      $ 40 "Wait: 0.5"
+      sleep(0.5)
+      $ 41 "MoveL"
+      $ 42 "Place_2" "breakAfter"
+      movel(Place_2_p, a=1.2, v=0.25)
+      $ 43 "Set DO[1]=Off"
+      set_standard_digital_out(1, False)
+      $ 44 "SetPayloadNode: {mass=0.0 kg; centerOfGravity=(0.0, 0.0, 0.0); Ixx=0.000000, Iyy=0.000000, Izz=0.000000, Ixy=0.000000, Ixz=0.000000, Iyz=0.000000, transitionTime: 0.05 s}"
+      set_target_payload(0.000000, [0.000000, 0.000000, 0.000000], [0.000000, 0.000000, 0.000000, 0.000000, 0.000000, 0.000000], 0.050000)
+      $ 45 "Wait: 0.5"
+      sleep(0.5)
+      $ 46 "MoveL"
+      $ 47 "Place_2_Exit" "breakAfter"
+      movel(Place_2_Exit_p, a=1.2, v=0.25)
+      $ 48 "Popup: Rutinas terminadas. Active DI[0] para repetir el programa."
+      popup("Rutinas terminadas. Active DI[0] para repetir el programa.", "Message", False, False, blocking=True)
+      $ 49 "Wait DI[0]=HI"
+      while (get_standard_digital_in(0) == False):
+        sync()
+      end
+      $ 50 "Wait: 0.2"
+      sleep(0.2)
+      $ 51 "Wait DI[0]=LO"
+      while (get_standard_digital_in(0) == True):
+        sync()
+      end
+    end
+  end
+end

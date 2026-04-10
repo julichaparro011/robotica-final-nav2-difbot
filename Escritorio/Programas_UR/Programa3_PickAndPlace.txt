@@ -1,0 +1,52 @@
+ Program
+   Variables Setup
+   Robot Program
+     Loop
+       MoveJ
+         Homee
+         Ciclo_PickPlace_1
+           MoveJ
+             Above_Pick1
+             MoveL
+               Pick1
+               Set DO[1]=On
+               SetPayloadNode: {mass=0.3 kg; centerOfGravity=(0.0, 0.0, 0.0); Ixx=0.000207, Iyy=0.000207, Izz=0.000207, Ixy=0.000000, Ixz=0.000000, Iyz=0.000000, transitionTime: 0.05 s}
+               Wait: 0.5
+               MoveL
+                 Pick1_Exit
+                 Wait: 0.5
+                 MoveJ
+                   Above_Place1
+                   Wait: 0.5
+                   MoveL
+                     Place_1
+                     Set DO[1]=Off
+                     SetPayloadNode: {mass=0.0 kg; centerOfGravity=(0.0, 0.0, 0.0); Ixx=0.000000, Iyy=0.000000, Izz=0.000000, Ixy=0.000000, Ixz=0.000000, Iyz=0.000000, transitionTime: 0.05 s}
+                     Wait: 0.5
+                     MoveL
+                       Place_1_Exit
+         Ciclo_PickPlace_2
+           MoveJ
+             Above_Pick_2
+             MoveL
+               Pick2
+               Set DO[1]=On
+               SetPayloadNode: {mass=0.3 kg; centerOfGravity=(0.0, 0.0, 0.0); Ixx=0.000207, Iyy=0.000207, Izz=0.000207, Ixy=0.000000, Ixz=0.000000, Iyz=0.000000, transitionTime: 0.05 s}
+               Wait: 0.5
+               MoveL
+                 Pick2_Exit
+                 Wait: 0.5
+                 MoveJ
+                   Above_Place2
+                   Wait: 0.5
+                   MoveL
+                     Place_2
+                     Set DO[1]=Off
+                     SetPayloadNode: {mass=0.0 kg; centerOfGravity=(0.0, 0.0, 0.0); Ixx=0.000000, Iyy=0.000000, Izz=0.000000, Ixy=0.000000, Ixz=0.000000, Iyz=0.000000, transitionTime: 0.05 s}
+                     Wait: 0.5
+                     MoveL
+                       Place_2_Exit
+         Popup: Rutinas terminadas. Active DI[0] para repetir el programa.
+         Wait DI[0]=HI
+         Wait: 0.2
+         Wait DI[0]=LO

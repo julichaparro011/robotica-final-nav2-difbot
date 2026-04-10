@@ -1,0 +1,30 @@
+ Program
+   Variables Setup
+   Robot Program
+     Popup: Se simulara la letra J
+     MoveL
+       J_Approach
+       J_1
+       J_2
+       J_3
+       J_Exit
+     Popup: Se simulara la letra C
+     MoveL
+       C_Approach
+       C_1
+       C_2
+       C_Exit
+     Popup: Se simulara la letra N
+     MoveL
+       N_Approach
+       N_1
+       N_2
+       N_Exit
+     Popup: Se simulara la letra G
+     MoveL
+       G_Approach
+       G_1
+       G_2
+       G_3
+       G_4
+       G_Exit

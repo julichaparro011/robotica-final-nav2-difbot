@@ -1,0 +1,588 @@
+Dbg [parser.cc:1086] Converting a deprecated source[/opt/ros/jazzy/opt/gz_sim_vendor/share/gz/gz-sim8/worlds/empty.sdf].
+Dbg [Converter.cc:116] Version[1.6] to Version[1.11]
+  Please use the gz sdf tool to update your SDF files.
+    $ gz sdf -c [sdf_file]
+Dbg [parser_urdf.cc:1558] extension [<plugin filename="libgz_ros2_control-system.so" name="gz_ros2_control::GazeboSimROS2ControlPlugin">
+    <parameters>/home/julichapa11/ur5_ws/install/ur5_robotiq_bringup/share/ur5_robotiq_bringup/config/controllers_sg.yaml</parameters>
+    <ros>
+        <namespace/>
+    </ros>
+</plugin>
+] not converted from URDF, probably already in SDF format.
+Dbg [parser_urdf.cc:427] Fixed Joint Reduction: extension lumping from [base] to [base_link]
+Dbg [parser_urdf.cc:2575]   STRING REPLACE: instances of _link name [base] with [base_link]
+Dbg [parser_urdf.cc:2582]         INITIAL STRING link [base]-->[base_link]: [<plugin filename="libgz_ros2_control-system.so" name="gz_ros2_control::GazeboSimROS2ControlPlugin">
+    <parameters>/home/julichapa11/ur5_ws/install/ur5_robotiq_bringup/share/ur5_robotiq_bringup/config/controllers_sg.yaml</parameters>
+    <ros>
+        <namespace/>
+    </ros>
+</plugin>
+]
+Dbg [parser_urdf.cc:2575]   STRING REPLACE: instances of _link name [base] with [base_link]
+Dbg [parser_urdf.cc:2582]         INITIAL STRING link [base]-->[base_link]: [<frame name="base_link-base_fixed_joint" attached_to="base_link">
+    <pose>0 0 0 0 0 3.141592653589793</pose>
+</frame>
+]
+Dbg [parser_urdf.cc:2582]         INITIAL STRING link [base]-->[base_link]: [<frame name="base" attached_to="base_link-base_fixed_joint">
+    <pose>0 0 0 0 0 0</pose>
+</frame>
+]
+Dbg [parser_urdf.cc:427] Fixed Joint Reduction: extension lumping from [base_link_inertia] to [base_link]
+Dbg [parser_urdf.cc:2575]   STRING REPLACE: instances of _link name [base_link_inertia] with [base_link]
+Dbg [parser_urdf.cc:2582]         INITIAL STRING link [base_link_inertia]-->[base_link]: [<plugin filename="libgz_ros2_control-system.so" name="gz_ros2_control::GazeboSimROS2ControlPlugin">
+    <parameters>/home/julichapa11/ur5_ws/install/ur5_robotiq_bringup/share/ur5_robotiq_bringup/config/controllers_sg.yaml</parameters>
+    <ros>
+        <namespace/>
+    </ros>
+</plugin>
+]
+Dbg [parser_urdf.cc:2575]   STRING REPLACE: instances of _link name [base_link_inertia] with [base_link]
+Dbg [parser_urdf.cc:2582]         INITIAL STRING link [base_link_inertia]-->[base_link]: [<frame name="base_link-base_fixed_joint" attached_to="base_link">
+    <pose>0 0 0 0 0 3.141592653589793</pose>
+</frame>
+]
+Dbg [parser_urdf.cc:2582]         INITIAL STRING link [base_link_inertia]-->[base_link]: [<frame name="base" attached_to="base_link-base_fixed_joint">
+    <pose>0 0 0 0 0 0</pose>
+</frame>
+]
+Dbg [parser_urdf.cc:2575]   STRING REPLACE: instances of _link name [base_link_inertia] with [base_link]
+Dbg [parser_urdf.cc:2582]         INITIAL STRING link [base_link_inertia]-->[base_link]: [<frame name="base_link-base_link_inertia" attached_to="base_link">
+    <pose>0 0 0 0 0 3.141592653589793</pose>
+</frame>
+]
+Dbg [parser_urdf.cc:2582]         INITIAL STRING link [base_link_inertia]-->[base_link]: [<frame name="base_link_inertia" attached_to="base_link-base_link_inertia">
+    <pose>0 0 0 0 0 0</pose>
+</frame>
+]
+Dbg [parser_urdf.cc:759] LINK NAME: [parent: base_link] from dMass
+Dbg [parser_urdf.cc:760]      MASS: [0]
+Dbg [parser_urdf.cc:761]        CG: [0, 0, 0]
+Dbg [parser_urdf.cc:763]         I: [0, 0, 0]
+Dbg [parser_urdf.cc:765]            [0, 0, 0]
+Dbg [parser_urdf.cc:767]            [0, 0, 0]
+Dbg [parser_urdf.cc:759] LINK NAME: [link : base_link_inertia] from dMass
+Dbg [parser_urdf.cc:760]      MASS: [4]
+Dbg [parser_urdf.cc:761]        CG: [0, 0, 0]
+Dbg [parser_urdf.cc:763]         I: [0.00443333, 0, 0]
+Dbg [parser_urdf.cc:765]            [0, 0.00443333, 0]
+Dbg [parser_urdf.cc:767]            [0, 0, 0.0072]
+Dbg [parser_urdf.cc:759] LINK NAME: [link in parent link: base_link_inertia] from dMass
+Dbg [parser_urdf.cc:760]      MASS: [4]
+Dbg [parser_urdf.cc:761]        CG: [0, 0, 0]
+Dbg [parser_urdf.cc:763]         I: [0.00443333, 0, 0]
+Dbg [parser_urdf.cc:765]            [0, 0.00443333, 0]
+Dbg [parser_urdf.cc:767]            [0, 0, 0.0072]
+Dbg [parser_urdf.cc:759] LINK NAME: [combined: base_link] from dMass
+Dbg [parser_urdf.cc:760]      MASS: [4]
+Dbg [parser_urdf.cc:761]        CG: [0, 0, 0]
+Dbg [parser_urdf.cc:763]         I: [0.00443333, 0, 0]
+Dbg [parser_urdf.cc:765]            [0, 0.00443333, 0]
+Dbg [parser_urdf.cc:767]            [0, 0, 0.0072]
+Dbg [parser_urdf.cc:775] LINK NAME: [base_link] from dMass
+Dbg [parser_urdf.cc:776]      MASS: [4]
+Dbg [parser_urdf.cc:777]        CG: [0, 0, 0]
+Dbg [parser_urdf.cc:780]         I: [0.00443333, 0, 0]
+Dbg [parser_urdf.cc:783]            [0, 0.00443333, 0]
+Dbg [parser_urdf.cc:786]            [0, 0, 0.0072]
+Dbg [parser_urdf.cc:986] lumping visual [] for link [base_link_inertia] to parent [base_link] with name [base_link_inertia]
+Dbg [parser_urdf.cc:1045] lumping collision [] for link [base_link_inertia] to parent [base_link] with name [base_link_inertia]
+Dbg [parser_urdf.cc:427] Fixed Joint Reduction: extension lumping from [gripper_base_link] to [tool0]
+Dbg [parser_urdf.cc:2575]   STRING REPLACE: instances of _link name [gripper_base_link] with [tool0]
+Dbg [parser_urdf.cc:2582]         INITIAL STRING link [gripper_base_link]-->[tool0]: [<plugin filename="libgz_ros2_control-system.so" name="gz_ros2_control::GazeboSimROS2ControlPlugin">
+    <parameters>/home/julichapa11/ur5_ws/install/ur5_robotiq_bringup/share/ur5_robotiq_bringup/config/controllers_sg.yaml</parameters>
+    <ros>
+        <namespace/>
+    </ros>
+</plugin>
+]
+Dbg [parser_urdf.cc:2575]   STRING REPLACE: instances of _link name [gripper_base_link] with [tool0]
+Dbg [parser_urdf.cc:2582]         INITIAL STRING link [gripper_base_link]-->[tool0]: [<frame name="base_link-base_fixed_joint" attached_to="base_link">
+    <pose>0 0 0 0 0 3.141592653589793</pose>
+</frame>
+]
+Dbg [parser_urdf.cc:2582]         INITIAL STRING link [gripper_base_link]-->[tool0]: [<frame name="base" attached_to="base_link-base_fixed_joint">
+    <pose>0 0 0 0 0 0</pose>
+</frame>
+]
+Dbg [parser_urdf.cc:2575]   STRING REPLACE: instances of _link name [gripper_base_link] with [tool0]
+Dbg [parser_urdf.cc:2582]         INITIAL STRING link [gripper_base_link]-->[tool0]: [<frame name="base_link-base_link_inertia" attached_to="base_link">
+    <pose>0 0 0 0 0 3.141592653589793</pose>
+</frame>
+]
+Dbg [parser_urdf.cc:2582]         INITIAL STRING link [gripper_base_link]-->[tool0]: [<frame name="base_link_inertia" attached_to="base_link-base_link_inertia">
+    <pose>0 0 0 0 0 0</pose>
+</frame>
+]
+Dbg [parser_urdf.cc:2575]   STRING REPLACE: instances of _link name [gripper_base_link] with [tool0]
+Dbg [parser_urdf.cc:2582]         INITIAL STRING link [gripper_base_link]-->[tool0]: [<frame name="gripper_mount_joint" attached_to="tool0">
+    <pose>0 0 0 0 0 0</pose>
+</frame>
+]
+Dbg [parser_urdf.cc:2582]         INITIAL STRING link [gripper_base_link]-->[tool0]: [<frame name="gripper_base_link" attached_to="gripper_mount_joint">
+    <pose>0 0 0 0 0 0</pose>
+</frame>
+]
+Dbg [parser_urdf.cc:759] LINK NAME: [parent: tool0] from dMass
+Dbg [parser_urdf.cc:760]      MASS: [0]
+Dbg [parser_urdf.cc:761]        CG: [0, 0, 0]
+Dbg [parser_urdf.cc:763]         I: [0, 0, 0]
+Dbg [parser_urdf.cc:765]            [0, 0, 0]
+Dbg [parser_urdf.cc:767]            [0, 0, 0]
+Dbg [parser_urdf.cc:759] LINK NAME: [link : gripper_base_link] from dMass
+Dbg [parser_urdf.cc:760]      MASS: [0.2]
+Dbg [parser_urdf.cc:761]        CG: [0, 0, 0]
+Dbg [parser_urdf.cc:763]         I: [0.001, 0, 0]
+Dbg [parser_urdf.cc:765]            [0, 0.001, 0]
+Dbg [parser_urdf.cc:767]            [0, 0, 0.001]
+Dbg [parser_urdf.cc:759] LINK NAME: [link in parent link: gripper_base_link] from dMass
+Dbg [parser_urdf.cc:760]      MASS: [0.2]
+Dbg [parser_urdf.cc:761]        CG: [0, 0, 0.02]
+Dbg [parser_urdf.cc:763]         I: [0.00108, 0, 0]
+Dbg [parser_urdf.cc:765]            [0, 0.00108, 0]
+Dbg [parser_urdf.cc:767]            [0, 0, 0.001]
+Dbg [parser_urdf.cc:759] LINK NAME: [combined: tool0] from dMass
+Dbg [parser_urdf.cc:760]      MASS: [0.2]
+Dbg [parser_urdf.cc:761]        CG: [0, 0, 0.02]
+Dbg [parser_urdf.cc:763]         I: [0.00108, 0, 0]
+Dbg [parser_urdf.cc:765]            [0, 0.00108, 0]
+Dbg [parser_urdf.cc:767]            [0, 0, 0.001]
+Dbg [parser_urdf.cc:775] LINK NAME: [tool0] from dMass
+Dbg [parser_urdf.cc:776]      MASS: [0.2]
+Dbg [parser_urdf.cc:777]        CG: [0, 0, 0.02]
+Dbg [parser_urdf.cc:780]         I: [0.001, 0, 0]
+Dbg [parser_urdf.cc:783]            [0, 0.001, 0]
+Dbg [parser_urdf.cc:786]            [0, 0, 0.001]
+Dbg [parser_urdf.cc:986] lumping visual [] for link [gripper_base_link] to parent [tool0] with name [gripper_base_link]
+Dbg [parser_urdf.cc:1045] lumping collision [] for link [gripper_base_link] to parent [tool0] with name [gripper_base_link]
+Dbg [parser_urdf.cc:427] Fixed Joint Reduction: extension lumping from [tool0_tcp] to [tool0]
+Dbg [parser_urdf.cc:2575]   STRING REPLACE: instances of _link name [tool0_tcp] with [tool0]
+Dbg [parser_urdf.cc:2582]         INITIAL STRING link [tool0_tcp]-->[tool0]: [<plugin filename="libgz_ros2_control-system.so" name="gz_ros2_control::GazeboSimROS2ControlPlugin">
+    <parameters>/home/julichapa11/ur5_ws/install/ur5_robotiq_bringup/share/ur5_robotiq_bringup/config/controllers_sg.yaml</parameters>
+    <ros>
+        <namespace/>
+    </ros>
+</plugin>
+]
+Dbg [parser_urdf.cc:2575]   STRING REPLACE: instances of _link name [tool0_tcp] with [tool0]
+Dbg [parser_urdf.cc:2582]         INITIAL STRING link [tool0_tcp]-->[tool0]: [<frame name="base_link-base_fixed_joint" attached_to="base_link">
+    <pose>0 0 0 0 0 3.141592653589793</pose>
+</frame>
+]
+Dbg [parser_urdf.cc:2582]         INITIAL STRING link [tool0_tcp]-->[tool0]: [<frame name="base" attached_to="base_link-base_fixed_joint">
+    <pose>0 0 0 0 0 0</pose>
+</frame>
+]
+Dbg [parser_urdf.cc:2575]   STRING REPLACE: instances of _link name [tool0_tcp] with [tool0]
+Dbg [parser_urdf.cc:2582]         INITIAL STRING link [tool0_tcp]-->[tool0]: [<frame name="base_link-base_link_inertia" attached_to="base_link">
+    <pose>0 0 0 0 0 3.141592653589793</pose>
+</frame>
+]
+Dbg [parser_urdf.cc:2582]         INITIAL STRING link [tool0_tcp]-->[tool0]: [<frame name="base_link_inertia" attached_to="base_link-base_link_inertia">
+    <pose>0 0 0 0 0 0</pose>
+</frame>
+]
+Dbg [parser_urdf.cc:2575]   STRING REPLACE: instances of _link name [tool0_tcp] with [tool0]
+Dbg [parser_urdf.cc:2582]         INITIAL STRING link [tool0_tcp]-->[tool0]: [<frame name="gripper_mount_joint" attached_to="tool0">
+    <pose>0 0 0 0 0 0</pose>
+</frame>
+]
+Dbg [parser_urdf.cc:2582]         INITIAL STRING link [tool0_tcp]-->[tool0]: [<frame name="gripper_base_link" attached_to="gripper_mount_joint">
+    <pose>0 0 0 0 0 0</pose>
+</frame>
+]
+Dbg [parser_urdf.cc:2575]   STRING REPLACE: instances of _link name [tool0_tcp] with [tool0]
+Dbg [parser_urdf.cc:2582]         INITIAL STRING link [tool0_tcp]-->[tool0]: [<frame name="tool0_to_tcp" attached_to="tool0">
+    <pose>0 0 0.15 0 0 0</pose>
+</frame>
+]
+Dbg [parser_urdf.cc:2582]         INITIAL STRING link [tool0_tcp]-->[tool0]: [<frame name="tool0_tcp" attached_to="tool0_to_tcp">
+    <pose>0 0 0 0 0 0</pose>
+</frame>
+]
+Dbg [parser_urdf.cc:427] Fixed Joint Reduction: extension lumping from [tool0] to [flange]
+Dbg [parser_urdf.cc:2575]   STRING REPLACE: instances of _link name [tool0] with [flange]
+Dbg [parser_urdf.cc:2582]         INITIAL STRING link [tool0]-->[flange]: [<plugin filename="libgz_ros2_control-system.so" name="gz_ros2_control::GazeboSimROS2ControlPlugin">
+    <parameters>/home/julichapa11/ur5_ws/install/ur5_robotiq_bringup/share/ur5_robotiq_bringup/config/controllers_sg.yaml</parameters>
+    <ros>
+        <namespace/>
+    </ros>
+</plugin>
+]
+Dbg [parser_urdf.cc:2575]   STRING REPLACE: instances of _link name [tool0] with [flange]
+Dbg [parser_urdf.cc:2582]         INITIAL STRING link [tool0]-->[flange]: [<frame name="base_link-base_fixed_joint" attached_to="base_link">
+    <pose>0 0 0 0 0 3.141592653589793</pose>
+</frame>
+]
+Dbg [parser_urdf.cc:2582]         INITIAL STRING link [tool0]-->[flange]: [<frame name="base" attached_to="base_link-base_fixed_joint">
+    <pose>0 0 0 0 0 0</pose>
+</frame>
+]
+Dbg [parser_urdf.cc:2575]   STRING REPLACE: instances of _link name [tool0] with [flange]
+Dbg [parser_urdf.cc:2582]         INITIAL STRING link [tool0]-->[flange]: [<frame name="base_link-base_link_inertia" attached_to="base_link">
+    <pose>0 0 0 0 0 3.141592653589793</pose>
+</frame>
+]
+Dbg [parser_urdf.cc:2582]         INITIAL STRING link [tool0]-->[flange]: [<frame name="base_link_inertia" attached_to="base_link-base_link_inertia">
+    <pose>0 0 0 0 0 0</pose>
+</frame>
+]
+Dbg [parser_urdf.cc:2575]   STRING REPLACE: instances of _link name [tool0] with [flange]
+Dbg [parser_urdf.cc:2582]         INITIAL STRING link [tool0]-->[flange]: [<frame name="gripper_mount_joint" attached_to="tool0">
+    <pose>0 0 0 0 0 0</pose>
+</frame>
+]
+Dbg [parser_urdf.cc:2582]         INITIAL STRING link [tool0]-->[flange]: [<frame name="gripper_base_link" attached_to="gripper_mount_joint">
+    <pose>0 0 0 0 0 0</pose>
+</frame>
+]
+Dbg [parser_urdf.cc:2575]   STRING REPLACE: instances of _link name [tool0] with [flange]
+Dbg [parser_urdf.cc:2582]         INITIAL STRING link [tool0]-->[flange]: [<frame name="tool0_to_tcp" attached_to="tool0">
+    <pose>0 0 0.15 0 0 0</pose>
+</frame>
+]
+Dbg [parser_urdf.cc:2582]         INITIAL STRING link [tool0]-->[flange]: [<frame name="tool0_tcp" attached_to="tool0_to_tcp">
+    <pose>0 0 0 0 0 0</pose>
+</frame>
+]
+Dbg [parser_urdf.cc:2575]   STRING REPLACE: instances of _link name [tool0] with [flange]
+Dbg [parser_urdf.cc:2582]         INITIAL STRING link [tool0]-->[flange]: [<frame name="flange-tool0" attached_to="flange">
+    <pose>0 0 0 1.570796326794896 0 1.570796326794896</pose>
+</frame>
+]
+Dbg [parser_urdf.cc:2582]         INITIAL STRING link [tool0]-->[flange]: [<frame name="tool0" attached_to="flange-tool0">
+    <pose>0 0 0 0 0 0</pose>
+</frame>
+]
+Dbg [parser_urdf.cc:759] LINK NAME: [parent: flange] from dMass
+Dbg [parser_urdf.cc:760]      MASS: [0]
+Dbg [parser_urdf.cc:761]        CG: [0, 0, 0]
+Dbg [parser_urdf.cc:763]         I: [0, 0, 0]
+Dbg [parser_urdf.cc:765]            [0, 0, 0]
+Dbg [parser_urdf.cc:767]            [0, 0, 0]
+Dbg [parser_urdf.cc:759] LINK NAME: [link : tool0] from dMass
+Dbg [parser_urdf.cc:760]      MASS: [0.2]
+Dbg [parser_urdf.cc:761]        CG: [0, 0, 0]
+Dbg [parser_urdf.cc:763]         I: [0.001, 0, 0]
+Dbg [parser_urdf.cc:765]            [0, 0.001, 0]
+Dbg [parser_urdf.cc:767]            [0, 0, 0.001]
+Dbg [parser_urdf.cc:759] LINK NAME: [link in parent link: tool0] from dMass
+Dbg [parser_urdf.cc:760]      MASS: [0.2]
+Dbg [parser_urdf.cc:761]        CG: [0.02, -5.66554e-18, 5.66554e-18]
+Dbg [parser_urdf.cc:763]         I: [0.001, 2.26622e-20, -2.26622e-20]
+Dbg [parser_urdf.cc:765]            [2.26622e-20, 0.00108, 6.41967e-36]
+Dbg [parser_urdf.cc:767]            [-2.26622e-20, 6.41967e-36, 0.00108]
+Dbg [parser_urdf.cc:759] LINK NAME: [combined: flange] from dMass
+Dbg [parser_urdf.cc:760]      MASS: [0.2]
+Dbg [parser_urdf.cc:761]        CG: [0.02, -5.66554e-18, 5.66554e-18]
+Dbg [parser_urdf.cc:763]         I: [0.001, 2.26622e-20, -2.26622e-20]
+Dbg [parser_urdf.cc:765]            [2.26622e-20, 0.00108, 6.41967e-36]
+Dbg [parser_urdf.cc:767]            [-2.26622e-20, 6.41967e-36, 0.00108]
+Dbg [parser_urdf.cc:775] LINK NAME: [flange] from dMass
+Dbg [parser_urdf.cc:776]      MASS: [0.2]
+Dbg [parser_urdf.cc:777]        CG: [0.02, -5.66554e-18, 5.66554e-18]
+Dbg [parser_urdf.cc:780]         I: [0.001, 1.20371e-35, -1.20371e-35]
+Dbg [parser_urdf.cc:783]            [1.20371e-35, 0.001, 2.67276e-51]
+Dbg [parser_urdf.cc:786]            [-1.20371e-35, 2.67276e-51, 0.001]
+Dbg [parser_urdf.cc:986] lumping visual [gripper_base_link] for link [tool0] to parent [flange] with name [gripper_base_link]
+Dbg [parser_urdf.cc:1045] lumping collision [gripper_base_link] for link [tool0] to parent [flange] with name [gripper_base_link]
+Dbg [parser_urdf.cc:427] Fixed Joint Reduction: extension lumping from [flange] to [wrist_3_link]
+Dbg [parser_urdf.cc:2575]   STRING REPLACE: instances of _link name [flange] with [wrist_3_link]
+Dbg [parser_urdf.cc:2582]         INITIAL STRING link [flange]-->[wrist_3_link]: [<plugin filename="libgz_ros2_control-system.so" name="gz_ros2_control::GazeboSimROS2ControlPlugin">
+    <parameters>/home/julichapa11/ur5_ws/install/ur5_robotiq_bringup/share/ur5_robotiq_bringup/config/controllers_sg.yaml</parameters>
+    <ros>
+        <namespace/>
+    </ros>
+</plugin>
+]
+Dbg [parser_urdf.cc:2575]   STRING REPLACE: instances of _link name [flange] with [wrist_3_link]
+Dbg [parser_urdf.cc:2582]         INITIAL STRING link [flange]-->[wrist_3_link]: [<frame name="base_link-base_fixed_joint" attached_to="base_link">
+    <pose>0 0 0 0 0 3.141592653589793</pose>
+</frame>
+]
+Dbg [parser_urdf.cc:2582]         INITIAL STRING link [flange]-->[wrist_3_link]: [<frame name="base" attached_to="base_link-base_fixed_joint">
+    <pose>0 0 0 0 0 0</pose>
+</frame>
+]
+Dbg [parser_urdf.cc:2575]   STRING REPLACE: instances of _link name [flange] with [wrist_3_link]
+Dbg [parser_urdf.cc:2582]         INITIAL STRING link [flange]-->[wrist_3_link]: [<frame name="base_link-base_link_inertia" attached_to="base_link">
+    <pose>0 0 0 0 0 3.141592653589793</pose>
+</frame>
+]
+Dbg [parser_urdf.cc:2582]         INITIAL STRING link [flange]-->[wrist_3_link]: [<frame name="base_link_inertia" attached_to="base_link-base_link_inertia">
+    <pose>0 0 0 0 0 0</pose>
+</frame>
+]
+Dbg [parser_urdf.cc:2575]   STRING REPLACE: instances of _link name [flange] with [wrist_3_link]
+Dbg [parser_urdf.cc:2582]         INITIAL STRING link [flange]-->[wrist_3_link]: [<frame name="gripper_mount_joint" attached_to="tool0">
+    <pose>0 0 0 0 0 0</pose>
+</frame>
+]
+Dbg [parser_urdf.cc:2582]         INITIAL STRING link [flange]-->[wrist_3_link]: [<frame name="gripper_base_link" attached_to="gripper_mount_joint">
+    <pose>0 0 0 0 0 0</pose>
+</frame>
+]
+Dbg [parser_urdf.cc:2575]   STRING REPLACE: instances of _link name [flange] with [wrist_3_link]
+Dbg [parser_urdf.cc:2582]         INITIAL STRING link [flange]-->[wrist_3_link]: [<frame name="tool0_to_tcp" attached_to="tool0">
+    <pose>0 0 0.15 0 0 0</pose>
+</frame>
+]
+Dbg [parser_urdf.cc:2582]         INITIAL STRING link [flange]-->[wrist_3_link]: [<frame name="tool0_tcp" attached_to="tool0_to_tcp">
+    <pose>0 0 0 0 0 0</pose>
+</frame>
+]
+Dbg [parser_urdf.cc:2575]   STRING REPLACE: instances of _link name [flange] with [wrist_3_link]
+Dbg [parser_urdf.cc:2582]         INITIAL STRING link [flange]-->[wrist_3_link]: [<frame name="flange-tool0" attached_to="flange">
+    <pose>0 0 0 1.570796326794896 0 1.570796326794896</pose>
+</frame>
+]
+Dbg [parser_urdf.cc:2582]         INITIAL STRING link [flange]-->[wrist_3_link]: [<frame name="tool0" attached_to="flange-tool0">
+    <pose>0 0 0 0 0 0</pose>
+</frame>
+]
+Dbg [parser_urdf.cc:2575]   STRING REPLACE: instances of _link name [flange] with [wrist_3_link]
+Dbg [parser_urdf.cc:2582]         INITIAL STRING link [flange]-->[wrist_3_link]: [<frame name="wrist_3-flange" attached_to="wrist_3_link">
+    <pose>0 0 0 -1.570796326794896 -1.570796326794897 0</pose>
+</frame>
+]
+Dbg [parser_urdf.cc:2582]         INITIAL STRING link [flange]-->[wrist_3_link]: [<frame name="flange" attached_to="wrist_3-flange">
+    <pose>0 0 0 0 0 0</pose>
+</frame>
+]
+Dbg [parser_urdf.cc:759] LINK NAME: [parent: wrist_3_link] from dMass
+Dbg [parser_urdf.cc:760]      MASS: [0.1879]
+Dbg [parser_urdf.cc:761]        CG: [0, 0, -0.001159]
+Dbg [parser_urdf.cc:763]         I: [8.08772e-05, 0, 0]
+Dbg [parser_urdf.cc:765]            [0, 8.08772e-05, 0]
+Dbg [parser_urdf.cc:767]            [0, 0, 0.000132117]
+Dbg [parser_urdf.cc:759] LINK NAME: [link : flange] from dMass
+Dbg [parser_urdf.cc:760]      MASS: [0.2]
+Dbg [parser_urdf.cc:761]        CG: [0, 0, 0]
+Dbg [parser_urdf.cc:763]         I: [0.001, 1.20371e-35, -1.20371e-35]
+Dbg [parser_urdf.cc:765]            [1.20371e-35, 0.001, 2.67276e-51]
+Dbg [parser_urdf.cc:767]            [-1.20371e-35, 2.67276e-51, 0.001]
+Dbg [parser_urdf.cc:759] LINK NAME: [link in parent link: flange] from dMass
+Dbg [parser_urdf.cc:760]      MASS: [0.2]
+Dbg [parser_urdf.cc:761]        CG: [-5.66554e-18, 4.44089e-18, 0.02]
+Dbg [parser_urdf.cc:763]         I: [0.00108, 0, 2.26622e-20]
+Dbg [parser_urdf.cc:765]            [0, 0.00108, -1.77636e-20]
+Dbg [parser_urdf.cc:767]            [2.26622e-20, -1.77636e-20, 0.001]
+Dbg [parser_urdf.cc:759] LINK NAME: [combined: wrist_3_link] from dMass
+Dbg [parser_urdf.cc:760]      MASS: [0.3879]
+Dbg [parser_urdf.cc:761]        CG: [-2.92113e-18, 2.28971e-18, 0.00975051]
+Dbg [parser_urdf.cc:763]         I: [0.00116088, 0, 2.26622e-20]
+Dbg [parser_urdf.cc:765]            [0, 0.00116088, -1.77636e-20]
+Dbg [parser_urdf.cc:767]            [2.26622e-20, -1.77636e-20, 0.00113212]
+Dbg [parser_urdf.cc:775] LINK NAME: [wrist_3_link] from dMass
+Dbg [parser_urdf.cc:776]      MASS: [0.3879]
+Dbg [parser_urdf.cc:777]        CG: [-2.92113e-18, 2.28971e-18, 0.00975051]
+Dbg [parser_urdf.cc:780]         I: [0.001124, -2.59449e-36, 1.16138e-20]
+Dbg [parser_urdf.cc:783]            [-2.59449e-36, 0.001124, -9.10337e-21]
+Dbg [parser_urdf.cc:786]            [1.16138e-20, -9.10337e-21, 0.00113212]
+Dbg [parser_urdf.cc:986] lumping visual [gripper_base_link] for link [flange] to parent [wrist_3_link] with name [gripper_base_link]
+Dbg [parser_urdf.cc:1045] lumping collision [gripper_base_link] for link [flange] to parent [wrist_3_link] with name [gripper_base_link]
+Dbg [parser_urdf.cc:427] Fixed Joint Reduction: extension lumping from [ft_frame] to [wrist_3_link]
+Dbg [parser_urdf.cc:2575]   STRING REPLACE: instances of _link name [ft_frame] with [wrist_3_link]
+Dbg [parser_urdf.cc:2582]         INITIAL STRING link [ft_frame]-->[wrist_3_link]: [<plugin filename="libgz_ros2_control-system.so" name="gz_ros2_control::GazeboSimROS2ControlPlugin">
+    <parameters>/home/julichapa11/ur5_ws/install/ur5_robotiq_bringup/share/ur5_robotiq_bringup/config/controllers_sg.yaml</parameters>
+    <ros>
+        <namespace/>
+    </ros>
+</plugin>
+]
+Dbg [parser_urdf.cc:2575]   STRING REPLACE: instances of _link name [ft_frame] with [wrist_3_link]
+Dbg [parser_urdf.cc:2582]         INITIAL STRING link [ft_frame]-->[wrist_3_link]: [<frame name="base_link-base_fixed_joint" attached_to="base_link">
+    <pose>0 0 0 0 0 3.141592653589793</pose>
+</frame>
+]
+Dbg [parser_urdf.cc:2582]         INITIAL STRING link [ft_frame]-->[wrist_3_link]: [<frame name="base" attached_to="base_link-base_fixed_joint">
+    <pose>0 0 0 0 0 0</pose>
+</frame>
+]
+Dbg [parser_urdf.cc:2575]   STRING REPLACE: instances of _link name [ft_frame] with [wrist_3_link]
+Dbg [parser_urdf.cc:2582]         INITIAL STRING link [ft_frame]-->[wrist_3_link]: [<frame name="base_link-base_link_inertia" attached_to="base_link">
+    <pose>0 0 0 0 0 3.141592653589793</pose>
+</frame>
+]
+Dbg [parser_urdf.cc:2582]         INITIAL STRING link [ft_frame]-->[wrist_3_link]: [<frame name="base_link_inertia" attached_to="base_link-base_link_inertia">
+    <pose>0 0 0 0 0 0</pose>
+</frame>
+]
+Dbg [parser_urdf.cc:2575]   STRING REPLACE: instances of _link name [ft_frame] with [wrist_3_link]
+Dbg [parser_urdf.cc:2582]         INITIAL STRING link [ft_frame]-->[wrist_3_link]: [<frame name="gripper_mount_joint" attached_to="tool0">
+    <pose>0 0 0 0 0 0</pose>
+</frame>
+]
+Dbg [parser_urdf.cc:2582]         INITIAL STRING link [ft_frame]-->[wrist_3_link]: [<frame name="gripper_base_link" attached_to="gripper_mount_joint">
+    <pose>0 0 0 0 0 0</pose>
+</frame>
+]
+Dbg [parser_urdf.cc:2575]   STRING REPLACE: instances of _link name [ft_frame] with [wrist_3_link]
+Dbg [parser_urdf.cc:2582]         INITIAL STRING link [ft_frame]-->[wrist_3_link]: [<frame name="tool0_to_tcp" attached_to="tool0">
+    <pose>0 0 0.15 0 0 0</pose>
+</frame>
+]
+Dbg [parser_urdf.cc:2582]         INITIAL STRING link [ft_frame]-->[wrist_3_link]: [<frame name="tool0_tcp" attached_to="tool0_to_tcp">
+    <pose>0 0 0 0 0 0</pose>
+</frame>
+]
+Dbg [parser_urdf.cc:2575]   STRING REPLACE: instances of _link name [ft_frame] with [wrist_3_link]
+Dbg [parser_urdf.cc:2582]         INITIAL STRING link [ft_frame]-->[wrist_3_link]: [<frame name="flange-tool0" attached_to="flange">
+    <pose>0 0 0 1.570796326794896 0 1.570796326794896</pose>
+</frame>
+]
+Dbg [parser_urdf.cc:2582]         INITIAL STRING link [ft_frame]-->[wrist_3_link]: [<frame name="tool0" attached_to="flange-tool0">
+    <pose>0 0 0 0 0 0</pose>
+</frame>
+]
+Dbg [parser_urdf.cc:2575]   STRING REPLACE: instances of _link name [ft_frame] with [wrist_3_link]
+Dbg [parser_urdf.cc:2582]         INITIAL STRING link [ft_frame]-->[wrist_3_link]: [<frame name="wrist_3-flange" attached_to="wrist_3_link">
+    <pose>0 0 0 -1.570796326794896 -1.570796326794897 0</pose>
+</frame>
+]
+Dbg [parser_urdf.cc:2582]         INITIAL STRING link [ft_frame]-->[wrist_3_link]: [<frame name="flange" attached_to="wrist_3-flange">
+    <pose>0 0 0 0 0 0</pose>
+</frame>
+]
+Dbg [parser_urdf.cc:2575]   STRING REPLACE: instances of _link name [ft_frame] with [wrist_3_link]
+Dbg [parser_urdf.cc:2582]         INITIAL STRING link [ft_frame]-->[wrist_3_link]: [<frame name="wrist_3_link-ft_frame" attached_to="wrist_3_link">
+    <pose>0 0 0 3.141592653589793 0 0</pose>
+</frame>
+]
+Dbg [parser_urdf.cc:2582]         INITIAL STRING link [ft_frame]-->[wrist_3_link]: [<frame name="ft_frame" attached_to="wrist_3_link-ft_frame">
+    <pose>0 0 0 0 0 0</pose>
+</frame>
+]
+Dbg [parser_urdf.cc:427] Fixed Joint Reduction: extension lumping from [base_link] to [base_link_parent]
+Dbg [parser_urdf.cc:2575]   STRING REPLACE: instances of _link name [base_link] with [base_link_parent]
+Dbg [parser_urdf.cc:2582]         INITIAL STRING link [base_link]-->[base_link_parent]: [<plugin filename="libgz_ros2_control-system.so" name="gz_ros2_control::GazeboSimROS2ControlPlugin">
+    <parameters>/home/julichapa11/ur5_ws/install/ur5_robotiq_bringup/share/ur5_robotiq_bringup/config/controllers_sg.yaml</parameters>
+    <ros>
+        <namespace/>
+    </ros>
+</plugin>
+]
+Dbg [parser_urdf.cc:2575]   STRING REPLACE: instances of _link name [base_link] with [base_link_parent]
+Dbg [parser_urdf.cc:2582]         INITIAL STRING link [base_link]-->[base_link_parent]: [<frame name="base_link-base_fixed_joint" attached_to="base_link">
+    <pose>0 0 0 0 0 3.141592653589793</pose>
+</frame>
+]
+Dbg [parser_urdf.cc:2582]         INITIAL STRING link [base_link]-->[base_link_parent]: [<frame name="base" attached_to="base_link-base_fixed_joint">
+    <pose>0 0 0 0 0 0</pose>
+</frame>
+]
+Dbg [parser_urdf.cc:2575]   STRING REPLACE: instances of _link name [base_link] with [base_link_parent]
+Dbg [parser_urdf.cc:2582]         INITIAL STRING link [base_link]-->[base_link_parent]: [<frame name="base_link-base_link_inertia" attached_to="base_link">
+    <pose>0 0 0 0 0 3.141592653589793</pose>
+</frame>
+]
+Dbg [parser_urdf.cc:2582]         INITIAL STRING link [base_link]-->[base_link_parent]: [<frame name="base_link_inertia" attached_to="base_link-base_link_inertia">
+    <pose>0 0 0 0 0 0</pose>
+</frame>
+]
+Dbg [parser_urdf.cc:2575]   STRING REPLACE: instances of _link name [base_link] with [base_link_parent]
+Dbg [parser_urdf.cc:2582]         INITIAL STRING link [base_link]-->[base_link_parent]: [<frame name="gripper_mount_joint" attached_to="tool0">
+    <pose>0 0 0 0 0 0</pose>
+</frame>
+]
+Dbg [parser_urdf.cc:2582]         INITIAL STRING link [base_link]-->[base_link_parent]: [<frame name="gripper_base_link" attached_to="gripper_mount_joint">
+    <pose>0 0 0 0 0 0</pose>
+</frame>
+]
+Dbg [parser_urdf.cc:2575]   STRING REPLACE: instances of _link name [base_link] with [base_link_parent]
+Dbg [parser_urdf.cc:2582]         INITIAL STRING link [base_link]-->[base_link_parent]: [<frame name="tool0_to_tcp" attached_to="tool0">
+    <pose>0 0 0.15 0 0 0</pose>
+</frame>
+]
+Dbg [parser_urdf.cc:2582]         INITIAL STRING link [base_link]-->[base_link_parent]: [<frame name="tool0_tcp" attached_to="tool0_to_tcp">
+    <pose>0 0 0 0 0 0</pose>
+</frame>
+]
+Dbg [parser_urdf.cc:2575]   STRING REPLACE: instances of _link name [base_link] with [base_link_parent]
+Dbg [parser_urdf.cc:2582]         INITIAL STRING link [base_link]-->[base_link_parent]: [<frame name="flange-tool0" attached_to="flange">
+    <pose>0 0 0 1.570796326794896 0 1.570796326794896</pose>
+</frame>
+]
+Dbg [parser_urdf.cc:2582]         INITIAL STRING link [base_link]-->[base_link_parent]: [<frame name="tool0" attached_to="flange-tool0">
+    <pose>0 0 0 0 0 0</pose>
+</frame>
+]
+Dbg [parser_urdf.cc:2575]   STRING REPLACE: instances of _link name [base_link] with [base_link_parent]
+Dbg [parser_urdf.cc:2582]         INITIAL STRING link [base_link]-->[base_link_parent]: [<frame name="wrist_3-flange" attached_to="wrist_3_link">
+    <pose>0 0 0 -1.570796326794896 -1.570796326794897 0</pose>
+</frame>
+]
+Dbg [parser_urdf.cc:2582]         INITIAL STRING link [base_link]-->[base_link_parent]: [<frame name="flange" attached_to="wrist_3-flange">
+    <pose>0 0 0 0 0 0</pose>
+</frame>
+]
+Dbg [parser_urdf.cc:2575]   STRING REPLACE: instances of _link name [base_link] with [base_link_parent]
+Dbg [parser_urdf.cc:2582]         INITIAL STRING link [base_link]-->[base_link_parent]: [<frame name="wrist_3_link-ft_frame" attached_to="wrist_3_link">
+    <pose>0 0 0 3.141592653589793 0 0</pose>
+</frame>
+]
+Dbg [parser_urdf.cc:2582]         INITIAL STRING link [base_link]-->[base_link_parent]: [<frame name="ft_frame" attached_to="wrist_3_link-ft_frame">
+    <pose>0 0 0 0 0 0</pose>
+</frame>
+]
+Dbg [parser_urdf.cc:2575]   STRING REPLACE: instances of _link name [base_link] with [base_link_parent]
+Dbg [parser_urdf.cc:2582]         INITIAL STRING link [base_link]-->[base_link_parent]: [<frame name="base_joint" attached_to="base_link_parent">
+    <pose>0 0 0 0 0 0</pose>
+</frame>
+]
+Dbg [parser_urdf.cc:2582]         INITIAL STRING link [base_link]-->[base_link_parent]: [<frame name="base_link" attached_to="base_joint">
+    <pose>0 0 0 0 0 0</pose>
+</frame>
+]
+Dbg [parser_urdf.cc:759] LINK NAME: [parent: base_link_parent] from dMass
+Dbg [parser_urdf.cc:760]      MASS: [0]
+Dbg [parser_urdf.cc:761]        CG: [0, 0, 0]
+Dbg [parser_urdf.cc:763]         I: [0, 0, 0]
+Dbg [parser_urdf.cc:765]            [0, 0, 0]
+Dbg [parser_urdf.cc:767]            [0, 0, 0]
+Dbg [parser_urdf.cc:759] LINK NAME: [link : base_link] from dMass
+Dbg [parser_urdf.cc:760]      MASS: [4]
+Dbg [parser_urdf.cc:761]        CG: [0, 0, 0]
+Dbg [parser_urdf.cc:763]         I: [0.00443333, 0, 0]
+Dbg [parser_urdf.cc:765]            [0, 0.00443333, 0]
+Dbg [parser_urdf.cc:767]            [0, 0, 0.0072]
+Dbg [parser_urdf.cc:759] LINK NAME: [link in parent link: base_link] from dMass
+Dbg [parser_urdf.cc:760]      MASS: [4]
+Dbg [parser_urdf.cc:761]        CG: [0, 0, 0]
+Dbg [parser_urdf.cc:763]         I: [0.00443333, 0, 0]
+Dbg [parser_urdf.cc:765]            [0, 0.00443333, 0]
+Dbg [parser_urdf.cc:767]            [0, 0, 0.0072]
+Dbg [parser_urdf.cc:759] LINK NAME: [combined: base_link_parent] from dMass
+Dbg [parser_urdf.cc:760]      MASS: [4]
+Dbg [parser_urdf.cc:761]        CG: [0, 0, 0]
+Dbg [parser_urdf.cc:763]         I: [0.00443333, 0, 0]
+Dbg [parser_urdf.cc:765]            [0, 0.00443333, 0]
+Dbg [parser_urdf.cc:767]            [0, 0, 0.0072]
+Dbg [parser_urdf.cc:775] LINK NAME: [base_link_parent] from dMass
+Dbg [parser_urdf.cc:776]      MASS: [4]
+Dbg [parser_urdf.cc:777]        CG: [0, 0, 0]
+Dbg [parser_urdf.cc:780]         I: [0.00443333, 0, 0]
+Dbg [parser_urdf.cc:783]            [0, 0.00443333, 0]
+Dbg [parser_urdf.cc:786]            [0, 0, 0.0072]
+Dbg [parser_urdf.cc:986] lumping visual [base_link_inertia] for link [base_link] to parent [base_link_parent] with name [base_link_inertia]
+Dbg [parser_urdf.cc:1045] lumping collision [base_link_inertia] for link [base_link] to parent [base_link_parent] with name [base_link_inertia]
+Dbg [parser_urdf.cc:2895] creating collision for link [base_link_parent] collision [base_link_inertia]
+Dbg [parser_urdf.cc:2940] creating visual for link [base_link_parent] visual [base_link_inertia]
+Dbg [parser_urdf.cc:2895] creating collision for link [shoulder_link] collision []
+Dbg [parser_urdf.cc:2940] creating visual for link [shoulder_link] visual []
+Dbg [parser_urdf.cc:2895] creating collision for link [upper_arm_link] collision []
+Dbg [parser_urdf.cc:2940] creating visual for link [upper_arm_link] visual []
+Dbg [parser_urdf.cc:2895] creating collision for link [forearm_link] collision []
+Dbg [parser_urdf.cc:2940] creating visual for link [forearm_link] visual []
+Dbg [parser_urdf.cc:2895] creating collision for link [wrist_1_link] collision []
+Dbg [parser_urdf.cc:2940] creating visual for link [wrist_1_link] visual []
+Dbg [parser_urdf.cc:2895] creating collision for link [wrist_2_link] collision []
+Dbg [parser_urdf.cc:2940] creating visual for link [wrist_2_link] visual []
+Dbg [parser_urdf.cc:2895] creating collision for link [wrist_3_link] collision []
+Dbg [parser_urdf.cc:2895] creating collision for link [wrist_3_link] collision [gripper_base_link]
+Dbg [parser_urdf.cc:2940] creating visual for link [wrist_3_link] visual []
+Dbg [parser_urdf.cc:2940] creating visual for link [wrist_3_link] visual [gripper_base_link]
+Dbg [parser_urdf.cc:2895] creating collision for link [left_finger_link] collision []
+Dbg [parser_urdf.cc:2940] creating visual for link [left_finger_link] visual []
+Dbg [parser_urdf.cc:2895] creating collision for link [right_finger_link] collision []
+Dbg [parser_urdf.cc:2940] creating visual for link [right_finger_link] visual []
+Dbg [parser.cc:963] Converting URDF to SDFormat and parsing it.

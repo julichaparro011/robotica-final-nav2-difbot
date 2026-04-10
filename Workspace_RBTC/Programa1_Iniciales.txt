@@ -1,0 +1,10 @@
+ Program
+   Variables Setup
+   Robot Program
+     Popup: Se simulará la letra J
+     MoveL
+       J_Approach
+       J_1
+       J_2
+       J_3
+       J_Exit

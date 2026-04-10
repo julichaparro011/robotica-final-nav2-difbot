@@ -1,0 +1,7 @@
+ Program
+   Variables Setup
+   Robot Program
+     Set DO[0]=On
+     Popup: El control sera compartido con un controlador externo
+     Wait: 5.0
+     Control by 192.168.56.1
