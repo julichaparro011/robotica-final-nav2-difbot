@@ -1,0 +1,23 @@
+# ROS 2 build folders
+build/
+install/
+log/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+
+# VS Code
+.vscode/
+
+# Temporary files
+*.swp
+*.tmp
+.DS_Store
+
+# Gazebo / ROS temporary
+/tmp/
+*.db3
+*.mcap
